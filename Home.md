@@ -1,4 +1,5 @@
 Welcome to the the_survival_challenge wiki!
+
 **The Survival Challenge**  
 A survival game on a deserted island that will test your survival skills!  
 
